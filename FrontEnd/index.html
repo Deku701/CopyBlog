@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copy Devesh | Premium Motorsports Insider</title>
+    <meta name="description" content="Get the edge in motorsports. Exclusive breakdowns, race strategies, and insider content from Formula 1 to Superbikes.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Supabase SDK & Init (Must load before CMS/Tracker) -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../backend/supabase-init.js"></script>
+    
+    <script>
+        // Critical Theme Loader (Prevents flash of unstyled content)
+        (function() {
+            const settings = JSON.parse(localStorage.getItem('copy_devesh_settings') || '{}');
+            if (settings.accent) document.documentElement.style.setProperty('--accent', settings.accent);
+            if (settings.bg) document.documentElement.style.setProperty('--bg-primary', settings.bg);
+            if (settings.fontSize) document.documentElement.style.fontSize = settings.fontSize + 'px';
+        })();
+    </script>
+    <script src="../backend/cms-core.js"></script>
+    <script src="../backend/tracker.js"></script>
+</head>
+<body>
+    <div class="progress-bar" id="reading-progress"></div>
+    <div class="noise"></div>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="logo" data-cms="brand-name">COPY DEVESH</a>
+            <div class="nav-links">
+                <a href="#featured">Articles</a>
+                <a href="#categories">Categories</a>
+                <a href="#newsletter">Newsletter</a>
+            </div>
+            <a href="#newsletter" class="btn btn-primary">Subscribe</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <span class="badge" data-cms="hero-badge">The Insider Newsletter</span>
+                <h1 data-cms="hero-title">Master the Track <br>With <span class="highlight">Copy Devesh</span></h1>
+                <p data-cms="hero-subtitle">Exclusive race breakdowns, engineering insights, and the latest news from the world of elite motorsports.</p>
+                <div class="hero-actions">
+                    <a href="#newsletter" class="btn btn-primary" data-cms="hero-cta1">Join the Inner Circle</a>
+                    <a href="#featured" class="btn btn-secondary" data-cms="hero-cta2">Read Latest Articles</a>
+                </div>
+            </div>
+            <div class="hero-bg">
+                <div class="overlay"></div>
+                <!-- Image will be injected via CSS or JS -->
+            </div>
+        </section>
+
+        <!-- Featured Articles -->
+        <section id="featured" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Latest Breakdowns</h2>
+                    <a href="articles.html" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div id="posts-grid" class="posts-grid">
+                    <!-- Posts will be dynamically loaded here -->
+                    <div class="loader">Loading latest insights...</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter / Lead Capture -->
+        <section id="newsletter" class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-box">
+                    <div class="newsletter-content">
+                        <h2 data-cms="signup-title">Get Ahead of the Pack</h2>
+                        <p data-cms="signup-subtitle">Join 10,000+ motorsport enthusiasts receiving weekly insider content that you won't find anywhere else.</p>
+                        <form id="subscribe-form" class="subscribe-form">
+                            <input type="email" placeholder="Enter your email address" required>
+                            <button type="submit" class="btn btn-primary">Get Early Access</button>
+                        </form>
+                        <p class="privacy-note">No spam. Only high-octane content.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <!-- Exit Intent Popup -->
+        <div id="exit-popup" class="exit-popup">
+            <div class="exit-content">
+                <button class="close-popup"><i class="fas fa-times"></i></button>
+                <h2>Wait! Don't Miss Out.</h2>
+                <p>90% of motorsport insights are missed by casual fans. Get the edge with our weekly deep dives.</p>
+                <form id="exit-form" class="subscribe-form">
+                    <input type="email" placeholder="Your best email" required>
+                    <button type="submit" class="btn btn-primary">Join the Insiders</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">COPY DEVESH</a>
+                    <p>Building the world's most engaged motorsports community.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Copy Devesh. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../backend/main.js"></script>
+</body>
+</html>

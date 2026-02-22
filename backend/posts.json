@@ -1,0 +1,43 @@
+[
+    {
+        "id": 1,
+        "title": "Why Formula 1 Drivers Train Like Elite Athletes",
+        "category": "Formula 1",
+        "excerpt": "Behind the wheel of an F1 car, drivers endure G-forces similar to fighter pilots. Here is the breakdown of their training regime.",
+        "image": "https://images.unsplash.com/photo-1541185933-ef5d8ed4d673?auto=format&fit=crop&q=80&w=800",
+        "author": "Devesh",
+        "date": "Feb 22, 2026",
+        "readTime": "6 min"
+    },
+    {
+        "id": 2,
+        "title": "Top 5 Superbikes That Dominate the Track",
+        "category": "Superbikes",
+        "excerpt": "From the Ducati Panigale to the BMW S1000RR, these machines are pushing the limits of street-legal performance.",
+        "image": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&q=80&w=800",
+        "author": "Devesh",
+        "date": "Feb 20, 2026",
+        "readTime": "8 min"
+    },
+    {
+        "id": 3,
+        "title": "What Makes a Race Car Fast? (Explained Simply)",
+        "category": "Motorsport News",
+        "excerpt": "It's not just about the engine. Aerodynamics, downforce, and tire compound play a massive role in victory.",
+        "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=800",
+        "author": "Devesh",
+        "date": "Feb 18, 2026",
+        "readTime": "5 min"
+    },
+    {
+        "id": 4,
+        "title": "The Evolution of Aero: From Wings to Ground Effect",
+        "category": "Engineering",
+        "excerpt": "A deep dive into how air manipulation changed racing forever, from the first wooden wings to the 2026 technical regulations.",
+        "image": "https://images.unsplash.com/photo-1547919307-1ecb10702e6f?auto=format&fit=crop&q=80&w=800",
+        "author": "Devesh",
+        "date": "Feb 23, 2026",
+        "readTime": "12 min",
+        "fullContent": true
+    }
+]
