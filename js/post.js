@@ -32,7 +32,7 @@ async function loadPost() {
             }
             
             // Final fallback to JSON
-            const resp = await fetch('../backend/posts.json');
+            const resp = await fetch('posts.json');
             const staticPosts = await resp.json();
             const sPost = staticPosts.find(p => p.id == postId);
             if (sPost) {

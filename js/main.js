@@ -28,7 +28,7 @@ async function loadFeaturedPosts() {
         // Fallback to static posts if DB is empty
         let allPosts = posts || [];
         if (allPosts.length === 0) {
-            const resp = await fetch('../backend/posts.json');
+            const resp = await fetch('posts.json');
             allPosts = await resp.json();
         }
 
